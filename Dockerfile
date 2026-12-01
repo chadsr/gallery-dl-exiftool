@@ -1,4 +1,4 @@
-FROM mikf123/gallery-dl:v1.32.20
+FROM mikf123/gallery-dl:v1.32.21
 
 RUN : \
     && apk --no-interactive update \
